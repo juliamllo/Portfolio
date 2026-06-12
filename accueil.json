@@ -1,0 +1,13 @@
+{
+  "nom": "Julia Mollo",
+  "metier": "Designer d'espace",
+  "accroche": "Architecture int&eacute;rieure et sc&eacute;nographie sur la C&ocirc;te d'Azur.",
+  "a_propos": "Dipl&ocirc;m&eacute;e en design d'espace, je travaille sur des projets d'architecture int&eacute;rieure et de sc&eacute;nographie, du concept aux plans d'ex&eacute;cution.",
+  "email": "julia.mllo03@gmail.com",
+  "telephone": "06 22 73 21 41",
+  "ville": "Monaco",
+  "instagram": "https://instagram.com/prenomnom",
+  "behance": "https://behance.net/prenomnom",
+  "logiciels": ["SketchUp", "D5 Render", "AutoCAD", "Photoshop"],
+  "projets": ["Louboutin", "Ambassador", "Barberis"]
+}

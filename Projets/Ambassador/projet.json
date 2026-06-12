@@ -1,0 +1,8 @@
+{
+  "titre": "Ambassador",
+  "discipline": "Architecture d'int&eacute;rieur",
+  "annee": 2026,
+  "lieu": "Menton",
+  "description": "Am&eacute;nager un appartement de 70m2 pour un couple.",
+  "images": ["hero.jpeg", "salon.jpg", "realite_salon2.jpeg", "salle_a_manger.jpg", "realite_sejour.jpeg", "cuisine1.jpg", "cuisine2.jpg", "realite_samanger.jpeg", "salle_de_bain.jpg", "realite_sdb.jpeg", "realite_chambre.jpeg"]
+}
